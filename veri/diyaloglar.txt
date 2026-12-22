@@ -1,6 +1,7 @@
 # Karakterlerin konuşmaları. Başlık: [kimlik.durum]
 # Her satır ayrı bir konuşma kutusudur. # ile başlayan satırlar okunmaz.
 # Karakterler kurmacadır; adları ve sözleri istediğin gibi değiştir.
+# Cevap seçtirmek için sözün altına: > Cevap -> hedef.baslik +5   (sondaki sayı yakınlık puanıdır, yazılmayabilir)
 # Kimlikler: mert, elif, burak, zeynep, hoca. [lavabo] tuvalette el yıkayınca görünür.
 
 [mudur]
@@ -52,16 +53,25 @@ Su buz gibi! Şimdi uyandım işte.
 [mert.sabah]
 Günaydın! Bugün de çamların altından yürüyerek mi geldin?
 İlk ders yazılı gibi bir şey olacakmış. Ben akşam kitabın kapağını açmadım.
+> Ben de açmadım, birlikte yanarız. -> mert.birlikte +6
+> Gel, iki dakikada anlatayım. -> mert.anlat +10
+> Çalışsaydın o zaman. -> mert.calis -6
 [mert.zil]
 Zil çaldı, hadi koş! Nurten Hoca geç kalanı tahtaya kaldırıyor.
 [mert.teneffus]
 Toprak sahada maç ayarlıyoruz. Kaleye geçen yok, haberin olsun.
+> Kaleye ben geçerim! -> mert.kaleci +8
+> Halı sahada Mazot Cemal'e soralım. -> mert.cemal +4
+> Maçla işim olmaz. -> mert.yok -4
 [mert.sinif]
 Yanına ben oturuyorum. Kopya yok ama, baştan söyleyeyim!
 
 [elif.sabah]
 Günaydın! Fen defterimi dün gece baştan sona temize çektim.
 İçinde bütün dönemin notları var, gözüm gibi bakıyorum.
+> Sınavdan önce bakabilir miyim? -> elif.bak +4
+> Emeğine sağlık, harika olmuş. -> elif.saol +9
+> Ne gerek vardı, kim okuyacak? -> elif.alindi -9
 [elif.zil]
 Geç kalmayalım, zil çaldı!
 [elif.gorev]
@@ -83,6 +93,9 @@ Dün beşinci sıradaydım, sıra bana gelene kadar zil çaldı.
 Tostum yarım kaldı! Neyse, sınıfta görüşürüz.
 [burak.teneffus]
 Bir tost, bir çay... Teneffüs dediğin budur.
+> Bana da bir lokma versene. -> burak.lokma +3
+> Yanına ayran benden. -> burak.ismar +8
+> Az ye, sıra kalkmıyor. -> burak.azye -5
 [burak.sinif]
 Çok acıktım, ders ne zaman bitiyor?
 
@@ -93,6 +106,9 @@ Bu bina 1960'ta yapılmış, kapının yanındaki levhada yazıyor.
 Hadi içeri! Yerine otur da yok yazılma.
 [zeynep.teneffus]
 Hava çok güzel. Keşke dersi çamların altında yapsak.
+> Hocaya söyleyelim, belki olur. -> zeynep.soyle +7
+> Çamların reçinesi yapışıyor ama. -> zeynep.recine +2
+> Ben sınıfı seviyorum. -> zeynep.sinifsev
 [zeynep.sinif]
 Soruları dikkatli oku, acele etme.
 
@@ -128,12 +144,17 @@ Zil çaldı! Topları bırakın, soyunma odasından doğru sınıfa.
 [cemal]
 Hoş geldin yeğenim, otur. Saha boş, maç mı yapacaksınız?
 Adım Cemal ama herkes Mazot Cemal der. Bidonu görünce anlarsın.
+> Yapalım, takımları kur! -> cemal.mac +6
+> Bu bidon neyin nesi? -> cemal.bidon +4
+> Şimdi olmaz, sonra uğrarım. -> cemal.sonra
 [cemal.zil]
 Zil çaldı yeğenim. Sen koş, ben hep buradayım.
 
 [haci]
 Kanka karne basalım mı? Notları değiştirelim mi?
 Renkli yazıcı bizde. Beden beş, matematik beş... Kim anlayacak?
+> Basalım kanka, ne lazım? -> haci.kabul +8
+> Müdür yakalarsa biteriz. Olmaz. -> haci.red
 [haci.zil]
 Zil çaldı ama teklif geçerli kanka: karne basalım mı?
 
@@ -199,3 +220,268 @@ Zil mi? Bu seti bitirmeden olmaz.
 [sonuclar]
 LH-A... Matematik... kırk iki. Olsun, sözlüde toparlarım.
 Yanındaki listede yüz alan var. Kim bu ya?
+
+# Oyunu durdurmayan kısa sözler. Aynı başlıktan her seferinde biri seçilir.
+[verdi]
+Eyvallah ya, çok iyi geldi!
+Bana mı? Adamsın!
+Yarısı sende kalsın istersen... Neyse, hepsini yedim.
+[vur]
+Ne atıyorsun ya!
+Ay! Kim attı onu?
+Hocaya söylerim bak!
+Bir daha atarsan fena olur.
+[vur.kar]
+Al sana! Dur, sıra bende!
+Ensemden içeri girdi, buz gibi!
+[vur.mudur]
+Evladım! O elindekini bana mı attın? Adını yazıyorum.
+[vur.haci]
+Kanka bana atacağına hocaya at.
+[tost.bitti]
+Kaşarı uzuyordu ya, efsane.
+[simit.bitti]
+Susamı cebime döküldü.
+[ayran.bitti]
+Bıyık oldu mu? Olmuş.
+[cay.bitti]
+Karton gibi ama sıcak işte.
+[cop.isabet]
+Basket! Bardağı çöpe böyle atarlar.
+Üç sayı! Çöp kovasına.
+[araba.kadir]
+Hooop! Mercedes'e dokunma, daha dün yıkattım!
+Çek elini oradan! Boya orijinal, orijinal!
+[araba.kadir2]
+Hâlâ dokunuyor! Gravatını da değiştireceksin, senin de!
+[araba.bak]
+Arka koltukta şemsiye var, torpidoda kaset.
+[kantinci.para]
+Bununla olmaz yeğenim, paran çıkışmıyor.
+[kantinci.tost]
+Kaşarlı mı? Zaten bir tek o var. Bir dakika, kızarsın.
+[kantinci.simit]
+Sabah fırından geldi, çıtır çıtır.
+[kantinci.ayran]
+Buz gibi, dolabın en arkasından.
+[kantinci.cay]
+Demli mi, açık mı? Neyse, demli koydum.
+[kantinci.hazir]
+Tezgâhta, al bakalım. Afiyet olsun.
+
+[tenis.aldi]
+Bu sayı benim!
+Köşeye bak, köşeye!
+Yavaş mı geldi sana?
+
+[tenis.verdi]
+Vay, iyi vurdun.
+Onu tutamazdım zaten.
+Raket kaydı elimden!
+
+[tenis.ralli]
+Of, ne ralliydi ama!
+
+[tenis.kazandi]
+On bir! Rövanşı yarın teneffüste.
+
+[tenis.kaybetti]
+Tebrikler ya. Bundan sonra masa senin.
+
+# Kendiliğinden olan olaylar
+[olay.kosan]
+Koridorda koşulmaz! Yavaş evladım, yavaş!
+Dur bakayım! Nereye bu acele?
+[olay.kosan.cevap]
+Özür dilerim hocam, tost bitiyordu!
+Tamam hocam, yürüyorum bak.
+[olay.kitap]
+Of ya, hepsi döküldü! Birini uzatsana.
+Çantanın dikişi attı, kitaplar yerde!
+[olay.kitap.sagol]
+Çok sağ ol! Bir sen durup yardım ettin.
+[olay.top]
+Abi topu atar mısın!
+Pardon! Topu yollasana!
+[olay.top.sagol]
+Eyvallah! Akşam maça gel.
+Güzel vuruş, sağ ol!
+[olay.kuyruk.0]
+Hop, sıranın sonu arkada!
+[olay.kuyruk.1]
+Ben buradaydım, para bozdurmaya gittim!
+[olay.kuyruk.2]
+Kaç dakikadır bekliyorum, kimse yoktu burada.
+[olay.kuyruk.3]
+Şahidim var! Kantinci abi görmedi mi beni?
+[olay.kuyruk.4]
+Kavga edene tost yok! İkiniz de arkaya.
+[olay.mudur]
+Teneffüste içeride ne işin var evladım? Kravatını da düzelt.
+Şu duvara kim yaslandı? Boya daha yeni!
+Koridorda toplanmayın çocuklar. Dersine çalıştın mı sen?
+[olay.kedi]
+Kantinci buna yine kaşar vermiş, baksana göbeğe.
+Gel pisi pisi. Bu okulun gerçek sahibi sensin.
+[olay.ucak]
+Gördün mü ne uçtu ama! Fizik dersinden öğrendim.
+Rekor! Yine benim uçağım!
+[olay.anons]
+Dikkat dikkat! Bahçede mavi mont bulundu. Sahibi nöbetçi öğretmene gelsin.
+On B sınıfından kim tebeşirleri aldıysa geri koysun. Kim olduğunu biliyoruz.
+Halk oyunları ekibi öğle arasında spor salonunda toplanacak.
+Kantinde veresiye defteri kapanmıştır. Tekrar ediyorum, kapanmıştır.
+[kar.yedim]
+Ah! Tam ensemden girdi!
+Kim attı onu? Görürsün sen!
+
+# Bayrak töreni
+[toren.1]
+Sevgili öğrenciler, yeni ders yılımız hayırlı olsun!
+[toren.2]
+Günaydın çocuklar! Başarılı bir yıl diliyorum. Sessizce sınıflara.
+[toren.mars]
+Korkma, sönmez bu şafaklarda yüzen al sancak;
+Sönmeden yurdumun üstünde tüten en son ocak.
+O benim milletimin yıldızıdır, parlayacak;
+O benimdir, o benim milletimindir ancak.
+Çatma, kurban olayım, çehreni ey nazlı hilâl!
+Kahraman ırkıma bir gül! Ne bu şiddet, bu celâl?
+Sana olmaz dökülen kanlarımız sonra helâl;
+Hakkıdır, Hakk'a tapan milletimin istiklâl.
+
+# Cevapların karşılıkları
+[mert.birlikte]
+Aha, işte arkadaş dediğin budur! Beraber tahtaya kalkarız artık.
+[mert.anlat]
+Dur, dur... Haa, öyle miymiş? Bunu kitap niye böyle söylemiyor?
+[mert.calis]
+Tamam be, sen de hoca gibi konuştun.
+[mert.kaleci]
+Süper! Bir kaleci bulduk ya, gerisi hikâye.
+[mert.cemal]
+Doğru, halı sahanın anahtarı onda. Sağ tarafta, soyunma kabinlerinin önünde oturur.
+[mert.yok]
+İyi, sen gül kokla o zaman.
+[mert.kirgin]
+Bana bir şeyler fırlatan sendin, değil mi? Küsüm sana.
+> Kusura bakma, elimden kaçtı. -> mert.baris +14
+> Tam isabetti ama! -> mert.isabet -4
+[mert.baris]
+Neyse neyse... Bir ayran ısmarlarsan unuturum.
+[mert.isabet]
+Çok komik. Sen görürsün teneffüste.
+[mert.dost]
+Kanka sana bir şey diyeyim mi, bu okuldan mezun olunca en çok teneffüsleri özleyeceğiz.
+[mert.kar]
+Kar tutmuş! Yere bakıp bir kartopu yap, bak neler oluyor.
+Yalnız müdüre denk getirme, geçen kış hepimiz ceza aldık.
+[mert.yagmur]
+Bu yağmurda maç olmaz. Kamelyanın altı kuru, orada bekleyelim.
+[mert.guz]
+Yaprakların üstünde top sürmek de ayrı dert. Top nereye gidiyor belli değil.
+[elif.bak]
+Tabii, ama köşelerini kıvırma ne olur.
+[elif.saol]
+Teşekkür ederim! İlk fark eden sensin.
+[elif.alindi]
+Yazılıda benden kâğıt istersen görüşürüz seninle.
+[elif.kirgin]
+Senin yüzünden saçım başım dağıldı. Konuşmuyorum.
+> Özür dilerim Elif. -> elif.baris +14
+> Rüzgârdandır o. -> elif.ruzgar -4
+[elif.baris]
+İyi, bu seferlik affettim.
+[elif.ruzgar]
+Rüzgâr silgi fırlatmıyor bildiğim kadarıyla!
+[elif.kar]
+Karda yürürken çıkan sesi çok seviyorum. Dinle bak: hart, hurt.
+[elif.yagmur]
+Defterlerim ıslanmasın diye çantamı montumun altına aldım.
+[elif.guz]
+Kuru yapraklardan birini defterimin arasına koydum. Yıllar sonra bulunca hatırlarım.
+[burak.lokma]
+Bir lokma dedin, yarısı gitti! Neyse, afiyet olsun.
+[burak.ismar]
+Ayran mı dedin? Sen bugün en sevdiğim insansın.
+[burak.azye]
+Tostuma laf yok!
+[burak.kar]
+Bu havada tost değil, çay kuyruğu uzun. Ellerim dondu.
+[burak.yagmur]
+Kantin tıklım tıklım, herkes yağmurdan kaçmış. Ama tostun kokusu daha güzel çıkıyor.
+[zeynep.soyle]
+Sen iste, ben de yanındayım. İkimize hayır diyemezler.
+[zeynep.recine]
+Doğru, geçen sene eteğime yapışmıştı, hâlâ çıkmadı.
+[zeynep.sinifsev]
+Pencere kenarındaysan haklısın.
+[zeynep.kar]
+Kadir'in arabasının üstü bembeyaz. Üstüne "beni yıka" yazan kim acaba?
+[zeynep.yagmur]
+Su birikintisinde okul ters duruyor, gördün mü?
+[zeynep.guz]
+Kavaklar sapsarı olmuş. Fotoğrafını çeksek ne güzel çıkardı.
+
+# Karne basma işi
+[haci.kabul]
+Boş karneler LH-C'de, öğretmen masasının üstünde. Al, bana getir.
+Müdür koridorda dolaşıyor. Göz göze gelirsen bittik; sınıflara gir, saklan.
+[haci.red]
+Sen bilirsin kanka. Teklif baki, ben hep buradayım.
+[haci.bekliyor]
+Karneler LH-C'deki masada kanka. Ben kapıyı kolluyorum.
+[haci.geldi]
+Getirdin mi? Aslansın! Yazıcı ısındı. Notları ne yapalım?
+> Hepsini beş yap! -> haci.besle +4
+> Matematik dört, gerisi üç. İnandırıcı olsun. -> haci.makul +4
+> Vazgeçtim kanka, yerine koyalım. -> haci.vazgec
+[haci.besle]
+Beden beş, matematik beş, davranış beş... Kanka bu karneyi ben bile yemem ama basıyorum.
+[haci.makul]
+Akıllı adamsın. Buna kimse bir şey demez.
+[haci.vazgec]
+Belki de haklısın. Emeksiz beş, beş değildir. Ben usulca yerine bırakırım.
+[haci.bitti]
+Kanka biz bu konuyu hiç konuşmadık, tamam mı?
+[karne.aldim]
+Aldım! Şimdi müdüre görünmeden Hacı'ya.
+[karne.yakalandi]
+Dur bakalım. O elindekiler ne? Boş karne mi?
+Bunları ben alıyorum. Hacı'ya da söyle, o yazıcıyı eve götürsün!
+
+[kopya.yakalandi]
+Was machst du da?! Herkes kendi kâğıdına!
+Ich sehe alles! Gözüm üstünde.
+Noch einmal, und... Bir daha görmeyeyim!
+
+# Halı saha maçı
+[cemal.mac]
+İyi. Üç dakika oynarsınız, kırmızı sizin takım. Telleri tekmelemek yok!
+[cemal.bidon]
+Mazot bidonu o. Kışın kabinlerin sobasını yakardık. Adım oradan kaldı işte.
+[cemal.sonra]
+Gel ne zaman istersen. Ben bir yere gitmiyorum.
+[saha.basla]
+Hadi bakalım, düdük benden!
+[saha.gol]
+Gol! Vay yeğenim, sol ayağına sağlık!
+Çatala! Bidonu deviriyordum sevinçten.
+Bunu ben gençken atardım işte.
+[saha.yedik]
+E savunma nerede yeğenim? Herkes ileri çıkmış!
+Kaleciye bağırmayın, adam ne yapsın!
+[saha.kurtaris]
+Kaleci uçtu! Buna çay benden.
+Aldı! Helal olsun.
+[saha.laf]
+Pas ver yeğenim, pas! Tek başına olmaz bu iş.
+Oğlum topa bak, bana bakma!
+Kanatlar boş, kanatlar!
+Şut çeksene, neyi bekliyorsun?
+[saha.kazandi]
+Kazandınız! Çayınız benden, ama bardakları geri isterim.
+[saha.kaybetti]
+Üzülme yeğenim, top yuvarlak. Rövanşı var bunun.
+[saha.berabere]
+Dostluk kazandı. Zaten en güzel skor budur.

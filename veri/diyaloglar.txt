@@ -1,0 +1,201 @@
+# Karakterlerin konuşmaları. Başlık: [kimlik.durum]
+# Her satır ayrı bir konuşma kutusudur. # ile başlayan satırlar okunmaz.
+# Karakterler kurmacadır; adları ve sözleri istediğin gibi değiştir.
+# Kimlikler: mert, elif, burak, zeynep, hoca. [lavabo] tuvalette el yıkayınca görünür.
+
+[mudur]
+Evladım, tören bitmeden sıradan ayrılmak yok. Kravatını da düzelt bakayım.
+Bu okuldan kimler geçti, siz de iz bırakın.
+
+[mudur.zil]
+Zil çaldı! Sessizce, koşmadan sınıflara.
+
+# Müdürün kürsüden sırayla söyledikleri; yanından geçerken duyulur
+[mudur.kursu]
+Sevgili öğrenciler! Bahçedeki güller koparılmak için değil, bakılmak için dikildi.
+Koridorda koşulmaz. Koşanı gördüm, adını da biliyorum.
+Tuvalette ayna önünde yarım saat saç yapan arkadaşımız... kendisi kim olduğunu biliyor.
+Zil çalınca herkes sırasında olacak. Sırasında!
+Sıraların üstünü kazımayın, o sıralar sizden yaşlı.
+
+[efe]
+Bi' saniye kanka, aynadan bakıp saçın üstünü rulo yapıyorum. Tam oturmadı daha.
+Jöleyi dün abimden aldım. Rüzgârda bile bozulmuyor.
+
+[efe.zil]
+Zil mi çaldı? Sen git, bu rulo bitmeden aynanın başından ayrılmam.
+
+[kabin]
+Dolu!
+
+[nobetci]
+Günaydın. Kravatını düzelt, müdür bey kapıda bakıyor.
+
+[nobetci.zil]
+Zil çaldı, hâlâ kapıda mısın? Koş!
+
+[ogrenci.9b]
+Selam! Sen LH-A'dan değil misin? Bizde coğrafya var birazdan.
+
+[ogrenci.9c]
+Hi! Yani selam. İngilizce yazılısına çalışıyorum da.
+
+[ogrenci.9sol]
+Bizim sınıf holün solunda kalıyor. Tek iyi yanı kapıya yakın olması!
+
+[ogrenci.10]
+Burası üst kat sınıfları, sen alt kattan mı kaçtın?
+
+[lavabo]
+Su buz gibi! Şimdi uyandım işte.
+
+[mert.sabah]
+Günaydın! Bugün de çamların altından yürüyerek mi geldin?
+İlk ders yazılı gibi bir şey olacakmış. Ben akşam kitabın kapağını açmadım.
+[mert.zil]
+Zil çaldı, hadi koş! Nurten Hoca geç kalanı tahtaya kaldırıyor.
+[mert.teneffus]
+Toprak sahada maç ayarlıyoruz. Kaleye geçen yok, haberin olsun.
+[mert.sinif]
+Yanına ben oturuyorum. Kopya yok ama, baştan söyleyeyim!
+
+[elif.sabah]
+Günaydın! Fen defterimi dün gece baştan sona temize çektim.
+İçinde bütün dönemin notları var, gözüm gibi bakıyorum.
+[elif.zil]
+Geç kalmayalım, zil çaldı!
+[elif.gorev]
+Çok fena bir şey oldu: fen defterim yok!
+Sabah bahçede elimdeydi, bir yerde düşürmüş olmalıyım. Bulmama yardım eder misin?
+[elif.bekliyor]
+Defterimi gördün mü? Kırmızı kaplı. Bahçede bir yerde olmalı.
+[elif.tesekkur]
+Buldun mu? Harikasın! Yazılıya bu defterden birlikte çalışırız.
+[elif.teneffus]
+Defteri çantama koydum, bir daha elimden bırakmam!
+[elif.sinif]
+Şşş, hoca bakıyor.
+
+[burak.sabah]
+Kantinde tost sırası uzamadan yetişmek lazım.
+Dün beşinci sıradaydım, sıra bana gelene kadar zil çaldı.
+[burak.zil]
+Tostum yarım kaldı! Neyse, sınıfta görüşürüz.
+[burak.teneffus]
+Bir tost, bir çay... Teneffüs dediğin budur.
+[burak.sinif]
+Çok acıktım, ders ne zaman bitiyor?
+
+[zeynep.sabah]
+Güller açmış, gördün mü? Büstün yanındaki sarılar en güzeli.
+Bu bina 1960'ta yapılmış, kapının yanındaki levhada yazıyor.
+[zeynep.zil]
+Hadi içeri! Yerine otur da yok yazılma.
+[zeynep.teneffus]
+Hava çok güzel. Keşke dersi çamların altında yapsak.
+[zeynep.sinif]
+Soruları dikkatli oku, acele etme.
+
+[hoca.sabah]
+Erkencisin, aferin. Zil çalınca sırana geçersin.
+[hoca.zil]
+Hadi evladım, yerine otur, derse başlıyoruz.
+[hoca.teneffus]
+Teneffüste sınıfta durma, çık biraz hava al.
+[hoca.vaktinde]
+Günaydın çocuklar. Herkes yerinde, ne güzel!
+Defterleri kapatın, üç soruluk küçük bir sözlü yapıyoruz.
+[hoca.gec]
+Saat kaç oldu evladım? Zil çalalı çok oldu!
+Otur bakalım. Bir dahakine dersi kapıdan dinlersin. Üç sorum var.
+[hoca.son]
+Bugünlük bu kadar. Karneni al, eve giderken oyalanma!
+
+[basketci.1]
+Orta sahadan sokan bugünün kralı! Ben az önce çembere değdirdim.
+Boşta top var, al da göster bakalım.
+[basketci.2]
+Bileği kır, sonra bırak. Bir gün girecek, hissediyorum.
+Girerse tostlar benden.
+[beden]
+Isınmadan şut yok evladım! Hadi bakalım, topu al, potaya bak.
+Uzaktan atarken daha çok geril, yakından yumuşak bırak.
+[beden.zil]
+Zil çaldı! Topları bırakın, soyunma odasından doğru sınıfa.
+
+
+# Halı sahanın arkasında, soyunma kabinlerinin önünde hep oturan adam
+[cemal]
+Hoş geldin yeğenim, otur. Saha boş, maç mı yapacaksınız?
+Adım Cemal ama herkes Mazot Cemal der. Bidonu görünce anlarsın.
+[cemal.zil]
+Zil çaldı yeğenim. Sen koş, ben hep buradayım.
+
+[haci]
+Kanka karne basalım mı? Notları değiştirelim mi?
+Renkli yazıcı bizde. Beden beş, matematik beş... Kim anlayacak?
+[haci.zil]
+Zil çaldı ama teklif geçerli kanka: karne basalım mı?
+
+[ozgur]
+Bak, kafasından kaldırıyorum! Hiç zorlanmıyorum!
+[ozgur.zil]
+Zil mi çaldı? Bir kere daha kaldırayım, geliyorum.
+[kaldirilan]
+Özgür, indir beni ya! Saçım bozuldu!
+
+[onur]
+Umut'un karnesine bak! Sınıf tekrarı yazıyor millet! Bu sınıfta kalmış!
+[umut]
+Ver şunu Onur ya! Daha bütünlemesi var onun!
+
+[kadir]
+Şu gravatı gördün mü? Kalın kalın, desenli desenli.
+O gravatı değiştirecek. Değiştireceeen!
+[samet]
+Evde başka kravat yok ki. Deseni de güzel bence.
+Ayakkabımı gördün mü? Sıranın üstüne bırakmıştım.
+[samet.bukuk]
+Ayakkabımın ucu niye havaya bakıyor?!
+
+# Yanlarından geçerken duyulan sahneler. Her satır "Ad: söz".
+[sahne.kravat]
+Kadir: Samet! O gravatııı değiştireceeen!
+Samet: Hocam nesi var, desenli işte...
+Kadir: Kalın kalın! Perde mi o, gravat mı?
+Samet: Bitek bu var hocam.
+Kadir: Değiştireceeen!
+[sahne.ayakkabi]
+Samet: Hocam ayakkabımın ucu havaya bakıyor!
+Kadir: Bırak ayakkabıyı! O gravatı değiştireceeen!
+[sahne.karne]
+Onur: Umut'un karnesinde sınıf tekrarı yazıyor millet!
+Umut: Ver şunu Onur!
+Onur: Bu sınıfta kalmış! Bakın, yazıyor işte!
+Umut: Bağırma ya, müdür duyacak!
+[sahne.kaldirma]
+Özgür: Bak bak, kafasından kaldırıyorum!
+Kız: Özgür indir beni ya!
+Özgür: Tüy gibi! Bir daha!
+Kız: Deli misin, saçım bozuldu!
+[sahne.haci]
+Hacı: Kanka karne basalım mı?
+Hacı: Notları değiştirelim mi?
+
+# Yeni kantin (okulun sol kapısından çıkınca karşıda), masa tenisi ve sınav panosu
+[kantinci]
+Tost var, simit var, ayran var. Parası olan sıraya girsin!
+Bozuk para yoksa sakız veririm, haberin olsun.
+[kantinci.zil]
+Zil çaldı, kapatıyorum tezgâhı. Koş dersine!
+[tenis.1]
+Kazanan masada kalır. Sıra yazdır, bekle.
+[tenis.2]
+Dokuz sekiz öndeyim, konuşturma beni!
+[tenis.1.zil]
+Son sayı, son sayı! Bitince geliyoruz.
+[tenis.2.zil]
+Zil mi? Bu seti bitirmeden olmaz.
+[sonuclar]
+LH-A... Matematik... kırk iki. Olsun, sözlüde toparlarım.
+Yanındaki listede yüz alan var. Kim bu ya?

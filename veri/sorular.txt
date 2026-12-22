@@ -1,0 +1,50 @@
+# Sınav soruları. Her derste bu listeden rastgele 3 soru gelir.
+# ? soru    - yanlış seçenek    * doğru seçenek    (2-4 seçenek)
+
+? Merzifon hangi ilimizin ilçesidir?
+- Çorum
+* Amasya
+- Samsun
+- Tokat
+
+? Amasya'nın içinden geçen ırmak hangisidir?
+* Yeşilırmak
+- Kızılırmak
+- Sakarya
+- Fırat
+
+? Suyun kimyasal formülü nedir?
+- CO2
+- O2
+* H2O
+- NaCl
+
+? İstiklal Marşı'nın şairi kimdir?
+- Namık Kemal
+* Mehmet Âkif Ersoy
+- Yahya Kemal Beyatlı
+- Orhan Veli Kanık
+
+? Türkiye Cumhuriyeti hangi yıl ilan edildi?
+- 1919
+- 1920
+* 1923
+- 1938
+
+? Bir üçgenin iç açılarının toplamı kaç derecedir?
+- 90
+* 180
+- 270
+- 360
+
+? 12 x 12 kaç eder?
+- 124
+* 144
+- 142
+- 164
+
+? Amasya Genelgesi hangi yıl yayımlandı?
+* 1919
+- 1921
+- 1923
+- 1915

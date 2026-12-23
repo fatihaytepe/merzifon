@@ -16,6 +16,8 @@ Sesler: OpenGameArt.org'daki kayıtlar, hepsi CC0 (kesildi, karıştırıldı, p
   kresiek the furry: dış ortam    Ylmir: Rain (loopable)    LukeRUSTLTD: rüzgâr    bretbernhoft: tava
   LEGIT Audio: The Shop    eXpl0it3r: alkış    syncopika: kuşlar    TinyWorlds: çatal bıçak
   Yaroslav_Novikov: çocuk sesleri    Nocturnal_Vanguard: hayret sesi
+Dükkân adları ve yerleri: Overture Maps Foundation places (CDLA-Permissive-2.0; Meta, Microsoft), AllThePlaces (CC0),
+  Foursquare Open Source Places (Apache-2.0, Copyright 2024 Foursquare Labs, Inc.); sokaklar © OpenStreetMap katkıcıları (ODbL)
 Yazılım: three.js (MIT, Copyright (c) three.js authors), postprocessing (Zlib), n8ao (CC0)
 
 İnsan modelleri ve hareketler: Microsoft Rocketbox (giysi renkleri ve bir başın saçı değiştirildi)

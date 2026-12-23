@@ -142,7 +142,7 @@ Girerse tostlar benden.
 Isınmadan şut yok evladım! Hadi bakalım, topu al, potaya bak.
 Uzaktan atarken daha çok geril, yakından yumuşak bırak.
 [beden.zil]
-Zil çaldı! Topları bırakın, soyunma odasından doğru sınıfa.
+Zil çaldı! Dersi olan soyunma odasından doğru sınıfa. Kalan topu alsın, salon boş.
 
 
 # Halı sahanın arkasında, soyunma kabinlerinin önünde hep oturan adam
@@ -161,7 +161,10 @@ Randevun defterde lan, unutmadım! Bir isteğin mi var?
 [cemal.vakit]
 Aha, tam vaktinde! 10-B geldi, ısınıyor. Hadi, dalın sahaya!
 [cemal.zil]
-Zil çaldı, hadi yaylan! Ben bu göbekle bir yere kaçamam zaten.
+Zil çaldı lan yeğenim, senin dersin yok mu? Neyse, saha boş, ben kimseye söylemem.
+> Hemen maç yapalım! -> cemal.mac +6
+> Randevu almak istiyorum. -> cemal.randevu +4
+> Derse koşuyorum. -> cemal.derse
 
 [haci]
 Kanka karne basalım mı? Notları değiştirelim mi?
@@ -384,6 +387,11 @@ Tamam, gel geç yerime. Ben listeye bakıp geliyorum.
 Al raketi, sıra sende. Bitince döneceğim ama!
 İyi hadi, bir maçlık. Yerim kapılmasın.
 
+# Maç sürerken zil çalınca
+[tenis.zil]
+Zil mi çaldı? Boş ver, maçı bitirelim!
+Ders beklesin, sayı benim!
+
 [tenis.aldi]
 Bu sayı benim!
 Köşeye bak, köşeye!
@@ -587,6 +595,8 @@ Hop, yeğenim! Halı saha vaktin geldi, 10-B seni bekliyor!
 Gelmedin lan, sahayı başkasına verdim! Ayıp oldu ha.
 [cemal.bidon]
 Mazot lan işte, ne olacak! Kışın kabinlerin sobasını yakardık, adım oradan kaldı.
+[cemal.derse]
+Aferin, koş! Ben bu göbekle bir yere kaçamam zaten.
 [cemal.sonra]
 İyi, canın bilir. Gelirken bir de tost kap, acıktım yine!
 [saha.basla]
@@ -660,3 +670,28 @@ Bedesten. Kubbeleri saymaya kalksam dokuz tane.
 Kapı şimdi kapalı. Avluda biraz dinleneyim.
 [dis.sadirvan]
 Oh, su buz gibi!
+
+# Sürülebilen araba ve bisiklet
+[arac.anahtar]
+Anahtar üstünde yeğenim. Vur gazına ama çizeni yakarım!
+Al götür, bi' tur at gel. Debriyajı koklatma ha!
+
+[arac.bisiklet]
+Zinciri biraz gıcırdıyor ama gider.
+Frenleri tutuyor mu acaba... Tutuyor, tutuyor.
+
+[arac.dur]
+Önce durmam lazım.
+
+[arac.carpma]
+Eyvah! Cemal abi beni öldürecek.
+Çizildi mi? Çizildi... Kimse görmedi.
+Off, tampon gitti!
+
+[arac.dusme]
+Ah, dizim! Bir şey yok, bir şey yok.
+Düştüm ama kimse görmediyse sayılmaz.
+
+[arac.kapi]
+Hop hop! Araçla okula girilmez, dışarı park et.
+Burası otopark değil evladım, dışarıda bırak.

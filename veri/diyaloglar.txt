@@ -124,6 +124,9 @@ Defterleri kapatın, üç soruluk küçük bir sözlü yapıyoruz.
 [hoca.gec]
 Saat kaç oldu evladım? Zil çalalı çok oldu!
 Otur bakalım. Bir dahakine dersi kapıdan dinlersin. Üç sorum var.
+# Ders sürerken kapıya yürüyene, o dersin öğretmeni söyler
+[ders.kapi]
+Nereye? Ders bitmedi daha, otur bakalım yerine.
 [hoca.son]
 Bugünlük bu kadar. Karneni al, eve giderken oyalanma!
 
@@ -309,7 +312,15 @@ Son sayı, son sayı! Bitince geliyoruz.
 Zil mi? Bu seti bitirmeden olmaz.
 [sonuclar]
 LH-A... Matematik... kırk iki. Olsun, sözlüde toparlarım.
-Yanındaki listede yüz alan var. Kim bu ya?
+Doksan beş alan iki kişi var, biri de Hacı! Nasıl oluyor bu?
+# Sınav sonuçlarına bakınca görünen liste: ad ve not. Duvardaki LH-A kâğıdı bir resimdir (levha/SinavSonuc.webp), ayrıca değiştirilir.
+[sonuclar.liste]
+İrjan Yatkın 95
+Samet 20
+Pötü 35
+İrhan 88
+Hacı 95
+Sen 42
 
 # Oyunu durdurmayan kısa sözler. Aynı başlıktan her seferinde biri seçilir.
 [verdi]

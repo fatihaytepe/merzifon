@@ -643,6 +643,19 @@ Kültür Cafe. Tam çay içmelik yer.
 Çay, kahve, tost, limonata... Okul çıkışı gelirim.
 [dis.cami]
 Sofular Camii. Avlusu ne kadar sakin.
+[dis.stadyum]
+Merzifon Şehir Stadyumu! Merzifonspor burada oynuyor.
+Tribün mavi beyaz. Bir maç günü gelmek lazım.
+[dis.saat]
+Saat kulesi ve Çelebi Mehmet Medresesi. Merzifon'un simgesi.
+[dis.belediye]
+Belediyeye kadar gelmişim, okul çok uzakta kaldı.
+[dis.pasa]
+Kara Mustafa Paşa Camii. Şadırvanı çok güzel.
+[dis.tashan]
+Taşhan... Avlusunda kervanlar konaklarmış.
+[dis.bedesten]
+Bedesten. Kubbeleri saymaya kalksam dokuz tane.
 [dis.kapi]
 Kapı şimdi kapalı. Avluda biraz dinleneyim.
 [dis.sadirvan]

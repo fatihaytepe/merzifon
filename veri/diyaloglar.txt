@@ -167,8 +167,35 @@ Zil mi çaldı? Bir kere daha kaldırayım, geliyorum.
 
 [onur]
 Umut'un karnesine bak! Sınıf tekrarı yazıyor millet! Bu sınıfta kalmış!
+Neyse kanka, sana poğaça ısmarlayayım mı?
+> Tamam, ısmarla! -> onur.kabul +5
+> Sağ ol, aç değilim. -> onur.red
+[onur.zil]
+Zil çaldı kanka, hadi sınıfa!
+[onur.kabul]
+Tamamdır! Düş peşime, kantine gidiyoruz.
+[onur.red]
+Sen bilirsin. Canın çekerse ben buradayım.
+[onur.yolda]
+Kantin okulun sol tarafında. Yürü, poğaçalar bitmeden yetişelim.
+[onur.ismarladi]
+Poğaça nasıldı? Yarın da sen ısmarlarsın artık.
+# Yürürken ve kantinde söyledikleri; oyunu durdurmaz
+[onur.gel]
+Hadi kanka, poğaçalar soğuyor!
+Nerede kaldın? Kantin bu tarafta!
+[onur.siparis]
+Abi, kankama bir peynirli poğaça. Benden!
+[onur.afiyet]
+Al kanka, afiyet olsun. Bu benden.
+[onur.gelmedi]
+Gelmedin be kanka. Neyse, başka zaman ısmarlarım.
+[onur.yarim]
+Zil çaldı! Poğaça borcum olsun, sonra ısmarlarım.
 [umut]
 Ver şunu Onur ya! Daha bütünlemesi var onun!
+[umut.yalniz]
+Onur kantine gitti, karnem de cebinde. Biraz kafamı dinleyeyim bari.
 
 [kadir]
 Şu gravatı gördün mü? Kalın kalın, desenli desenli.
@@ -240,6 +267,8 @@ Evladım! O elindekini bana mı attın? Adını yazıyorum.
 Kanka bana atacağına hocaya at.
 [tost.bitti]
 Kaşarı uzuyordu ya, efsane.
+[pogaca.bitti]
+Peynirlisi başka oluyor. Hele ısmarlama olunca.
 [simit.bitti]
 Susamı cebime döküldü.
 [ayran.bitti]

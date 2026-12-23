@@ -126,7 +126,9 @@ Saat kaç oldu evladım? Zil çalalı çok oldu!
 Otur bakalım. Bir dahakine dersi kapıdan dinlersin. Üç sorum var.
 # Ders sürerken kapıya yürüyene, o dersin öğretmeni söyler
 [ders.kapi]
-Nereye? Ders bitmedi daha, otur bakalım yerine.
+Hey! Nereye? Ders bitmedi!
+[ders.cagir]
+Gel buraya çabuk!
 [hoca.son]
 Bugünlük bu kadar. Karneni al, eve giderken oyalanma!
 

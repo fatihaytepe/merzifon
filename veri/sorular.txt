@@ -1,5 +1,104 @@
-# Sınav soruları. Her derste bu listeden rastgele 3 soru gelir.
+# Sınav soruları.
 # ? soru    - yanlış seçenek    * doğru seçenek    (2-4 seçenek)
+#
+# [Almanca]: güncel (Three.js) oyunda Frau Aksoy'un yazılısı. Sorular sırayla gelir:
+#            ilk gün ilk 3 soru, ikinci gün sonraki 3 soru... Beş günde 15 soru sorulur,
+#            15'ten sonrakilere sıra gelmez.
+# [Genel]:   eski C++ oyununun sınavı. Her derste rastgele 3 soru gelir.
+
+[Almanca]
+
+? Was bedeutet „das Heft“?
+- Kalem
+* Defter
+- Sıra
+- Tahta
+
+? Ich ___ aus Merzifon.
+- kommst
+- kommen
+* komme
+- kommt
+
+? Wie sagt man „Günaydın“ auf Deutsch?
+* Guten Morgen
+- Gute Nacht
+- Auf Wiedersehen
+- Danke
+
+? Was bedeutet „die Schule“?
+- Ev
+* Okul
+- Çarşı
+- Park
+
+? Er ___ einen Bruder.
+- habe
+- hast
+- haben
+* hat
+
+? Welche Farbe hat der Schnee?
+* weiß
+- rot
+- grün
+- schwarz
+
+? Was bedeutet „der Regen“?
+- Rüzgâr
+- Güneş
+* Yağmur
+- Bulut
+
+? Wir ___ in die Kantine.
+- geht
+* gehen
+- gehst
+- gehe
+
+? Wie viel ist zwölf minus vier?
+- sechs
+- sieben
+- neun
+* acht
+
+? Was bedeutet „der Winter“?
+* Kış
+- Yaz
+- Bahar
+- Güz
+
+? ___ Mädchen spielt Tischtennis.
+- Der
+- Die
+* Das
+- Den
+
+? Wie heißt „kar topu“ auf Deutsch?
+- der Fußball
+* der Schneeball
+- der Handschuh
+- der Regenschirm
+
+? Was bedeutet „die Ferien“?
+- Karne
+- Sınav
+- Ödev
+* Tatil
+
+? Im Sommer ist es ___.
+* warm
+- kalt
+- dunkel
+- nass
+
+? Bis bald! ne demektir?
+- Teşekkürler
+- İyi geceler
+* Görüşürüz
+- Afiyet olsun
+
+[Genel]
 
 ? Merzifon hangi ilimizin ilçesidir?
 - Çorum

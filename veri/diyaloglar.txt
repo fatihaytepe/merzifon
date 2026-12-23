@@ -485,3 +485,35 @@ Kazandınız! Çayınız benden, ama bardakları geri isterim.
 Üzülme yeğenim, top yuvarlak. Rövanşı var bunun.
 [saha.berabere]
 Dostluk kazandı. Zaten en güzel skor budur.
+
+# Okulun dışı: kapıdan çıkış, dönüş ve gezilen yerler (three/src/mantik/dis.js)
+[dis.cikis]
+Çok uzaklaşma, zil çalmadan dön!
+Gözüm üstünde, zile yetiş ha!
+[dis.donus]
+Hoş geldin, vaktinde döndün.
+Aferin, tam zamanında.
+[dis.zil]
+Zil çaldı! Okula koşmam lazım.
+[dis.sinir]
+Daha uzağa gitmeyeyim, zile yetişemem.
+Bu kadar uzaklaşmak yeter, geri döneyim.
+[dis.park]
+Kültür Parkı... Burada hava hep serin.
+[dis.havuz]
+Havuzun başı ne güzel, biraz oturulur.
+[dis.ucak]
+Uçağa bak! Sanki birazdan havalanacak.
+[dis.anit]
+Merzifon'un göğünden jet sesi hiç eksik olmaz.
+Küçükken hep bunun pilotu olacağım derdim.
+[dis.kafe]
+Kültür Cafe. Tam çay içmelik yer.
+[dis.menu]
+Çay, kahve, tost, limonata... Okul çıkışı gelirim.
+[dis.cami]
+Sofular Camii. Avlusu ne kadar sakin.
+[dis.kapi]
+Kapı şimdi kapalı. Avluda biraz dinleneyim.
+[dis.sadirvan]
+Oh, su buz gibi!

@@ -171,6 +171,9 @@ Renkli yazıcı bizde. Beden beş, matematik beş... Kim anlayacak?
 [haci.zil]
 Zil çaldı ama teklif geçerli kanka: karne basalım mı?
 
+[ozgur.meydan]
+Hayırdır, sen bana mı dayılanıyon?
+
 [ozgur]
 Bak, kafasından kaldırıyorum! Hiç zorlanmıyorum!
 [ozgur.zil]

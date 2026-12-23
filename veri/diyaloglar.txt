@@ -142,13 +142,13 @@ Zil çaldı! Topları bırakın, soyunma odasından doğru sınıfa.
 
 # Halı sahanın arkasında, soyunma kabinlerinin önünde hep oturan adam
 [cemal]
-Hoş geldin yeğenim, otur. Saha boş, maç mı yapacaksınız?
-Adım Cemal ama herkes Mazot Cemal der. Bidonu görünce anlarsın.
+Ooo, gel lan yeğenim, çök şöyle! Maç mı yapacaksınız?
+Bana Mazot Cemal derler. Göbeğe bakma, bunun içi komple kas!
 > Yapalım, takımları kur! -> cemal.mac +6
 > Bu bidon neyin nesi? -> cemal.bidon +4
 > Şimdi olmaz, sonra uğrarım. -> cemal.sonra
 [cemal.zil]
-Zil çaldı yeğenim. Sen koş, ben hep buradayım.
+Zil çaldı, hadi yaylan! Ben bu göbekle bir yere kaçamam zaten.
 
 [haci]
 Kanka karne basalım mı? Notları değiştirelim mi?
@@ -169,6 +169,7 @@ Zil mi çaldı? Bir kere daha kaldırayım, geliyorum.
 Umut'un karnesine bak! Sınıf tekrarı yazıyor millet! Bu sınıfta kalmış!
 Neyse kanka, sana poğaça ısmarlayayım mı?
 > Tamam, ısmarla! -> onur.kabul +5
+> Birlikte Cankan dinleyelim mi? -> onur.cankan +5
 > Sağ ol, aç değilim. -> onur.red
 [onur.zil]
 Zil çaldı kanka, hadi sınıfa!
@@ -180,6 +181,14 @@ Sen bilirsin. Canın çekerse ben buradayım.
 Kantin okulun sol tarafında. Yürü, poğaçalar bitmeden yetişelim.
 [onur.ismarladi]
 Poğaça nasıldı? Yarın da sen ısmarlarsın artık.
+> Birlikte Cankan dinleyelim mi? -> onur.cankan +5
+> Çok güzeldi, eline sağlık. -> onur.red
+[onur.cankan]
+Tamam kanka, dinleyelim! Gel şöyle oturalım, telefondan açarım.
+[onur.cankan.basladi]
+Ooo, bu şarkıya bayılıyorum!
+[onur.cankan.son]
+Çok iyi geldi be kanka. Yine dinleyelim.
 # Yürürken ve kantinde söyledikleri; oyunu durdurmaz
 [onur.gel]
 Hadi kanka, poğaçalar soğuyor!
@@ -194,8 +203,38 @@ Gelmedin be kanka. Neyse, başka zaman ısmarlarım.
 Zil çaldı! Poğaça borcum olsun, sonra ısmarlarım.
 [umut]
 Ver şunu Onur ya! Daha bütünlemesi var onun!
+Karneyi boş ver, bir şey mi diyecektin?
+> Birlikte Cankan dinleyelim mi? -> umut.cankan +5
+> Yok, kolay gelsin. -> umut.sonra
+[umut.zil]
+Zil çaldı, karne Onur'da kaldı!
+[umut.sonra]
+Sağ ol. Şu karneyi bir alayım da...
 [umut.yalniz]
 Onur kantine gitti, karnem de cebinde. Biraz kafamı dinleyeyim bari.
+> Birlikte Cankan dinleyelim mi? -> umut.cankan +5
+> Dinlen sen, görüşürüz. -> umut.yalniz.sonra
+[umut.yalniz.sonra]
+Görüşürüz kanka.
+[umut.cankan]
+Tamam, dinleyelim! Karneyi de unuturum. Gel oturalım, telefonumdan açayım.
+[umut.cankan.basladi]
+İşte bu! Karne marne kalmadı aklımda.
+[umut.cankan.son]
+Keyfim yerine geldi, sağ ol kanka.
+# Telefondan şarkı dinlerken ikisinin de söyledikleri. Şarkı listesi: three/src/sarkilar.js
+[cankan.liste]
+Hangisini açayım? Sen seç.
+[cankan.bitti]
+Bir tane daha açalım mı?
+[cankan.internet]
+İnternet çekmiyor kanka, şarkı açılmadı.
+[cankan.acilmadi]
+Bu şarkı açılmadı, başkasını seçelim.
+[cankan.vazgec]
+Neyse, başka zaman dinleriz.
+[cankan.zil]
+Zil çaldı! Kalanını sonra dinleriz.
 
 [kadir]
 Şu gravatı gördün mü? Kalın kalın, desenli desenli.
@@ -486,26 +525,26 @@ Noch einmal, und... Bir daha görmeyeyim!
 
 # Halı saha maçı
 [cemal.mac]
-İyi. Üç dakika oynarsınız, kırmızı sizin takım. Telleri tekmelemek yok!
+Üç dakika, kırmızı sizin. Telleri tekmeleyenin kulağını koparırım ha!
 [cemal.bidon]
-Mazot bidonu o. Kışın kabinlerin sobasını yakardık. Adım oradan kaldı işte.
+Mazot lan işte, ne olacak! Kışın kabinlerin sobasını yakardık, adım oradan kaldı.
 [cemal.sonra]
-Gel ne zaman istersen. Ben bir yere gitmiyorum.
+İyi, canın bilir. Gelirken bir de tost kap, acıktım yine!
 [saha.basla]
-Hadi bakalım, düdük benden!
+Hadi aslanlarım, koşun! Ben koşamam, göbek önden gidiyor.
 [saha.gol]
 Gol! Vay yeğenim, sol ayağına sağlık!
 Çatala! Bidonu deviriyordum sevinçten.
-Bunu ben gençken atardım işte.
+Gençken ben bunu göbeğimle atardım be!
 [saha.yedik]
 E savunma nerede yeğenim? Herkes ileri çıkmış!
-Kaleciye bağırmayın, adam ne yapsın!
+Kaleci değil elek mübarek!
 [saha.kurtaris]
 Kaleci uçtu! Buna çay benden.
 Aldı! Helal olsun.
 [saha.laf]
 Pas ver yeğenim, pas! Tek başına olmaz bu iş.
-Oğlum topa bak, bana bakma!
+Topa bak lan, bana ne bakıyorsun!
 Kanatlar boş, kanatlar!
 Şut çeksene, neyi bekliyorsun?
 [saha.kazandi]

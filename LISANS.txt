@@ -15,7 +15,7 @@ Sesler: OpenGameArt.org'daki kayıtlar, hepsi CC0 (kesildi, karıştırıldı, p
   Yaroslav_Novikov: çocuk sesleri    Nocturnal_Vanguard: hayret sesi
 Yazılım: three.js (MIT, Copyright (c) three.js authors), postprocessing (Zlib), n8ao (CC0)
 
-İnsan modelleri ve hareketler: Microsoft Rocketbox (giysi renkleri değiştirildi)
+İnsan modelleri ve hareketler: Microsoft Rocketbox (giysi renkleri ve bir başın saçı değiştirildi)
 
 MIT License
 

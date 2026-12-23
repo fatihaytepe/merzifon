@@ -175,18 +175,29 @@ Zil mi çaldı? Bir kere daha kaldırayım, geliyorum.
 
 [onur]
 Umut'un karnesine bak! Sınıf tekrarı yazıyor millet! Bu sınıfta kalmış!
-Neyse kanka, sana poğaça ısmarlayayım mı?
-> Tamam, ısmarla! -> onur.kabul +5
+Neyse kanka, sana poğaça ısmarlayayım mı? Beraber de gideriz.
+> Olur, beraber gidelim! -> onur.beraber +5
+> Olur, sen al getir. -> onur.kabul +5
 > Birlikte Cankan dinleyelim mi? -> onur.cankan +5
 > Sağ ol, aç değilim. -> onur.red
 [onur.zil]
 Zil çaldı kanka, hadi sınıfa!
 [onur.kabul]
-Tamamdır! Kantine gidip poğaçanı getireyim. İstersen sen de gel.
+Tamamdır! Sen burada bekle, kantinden alıp getiriyorum.
+[onur.beraber]
+Hadi o zaman, yürü! Kantin okulun sol tarafında.
+[onur.katil]
+Oo, gel tabii! Beraber gidelim.
 [onur.red]
 Sen bilirsin. Canın çekerse ben buradayım.
 [onur.yolda]
-Kantine gidiyorum, poğaçalar bitmeden yetişeyim. Sen istersen burada bekle, getiririm.
+Kantine gidiyorum, poğaçalar bitmeden yetişeyim.
+> Dur, ben de geliyorum! -> onur.katil
+> Tamam, bekliyorum. -> onur.bekle
+[onur.bekle]
+Hemen dönerim.
+[onur.beraberiz]
+Hadi yürüyelim, poğaçalar bitmesin.
 [onur.ismarladi]
 Poğaça nasıldı? Yarın da sen ısmarlarsın artık.
 > Birlikte Cankan dinleyelim mi? -> onur.cankan +5
@@ -198,6 +209,11 @@ Ooo, bu şarkıya bayılıyorum!
 [onur.cankan.son]
 Çok iyi geldi be kanka. Yine dinleyelim.
 # Yürürken ve kantinde söyledikleri; oyunu durdurmaz
+[onur.hadi]
+Hadi kanka, gelsene!
+Yürü kanka, poğaçalar soğuyor!
+[onur.getireyim]
+Neyse, sen dur. Ben alıp getiririm.
 [onur.gelal]
 Poğaçan bende kanka, gel al!
 Hadi, soğuyor bu!

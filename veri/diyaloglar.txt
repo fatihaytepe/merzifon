@@ -166,6 +166,17 @@ Zil çaldı lan yeğenim, senin dersin yok mu? Neyse, saha boş, ben kimseye sö
 > Randevu almak istiyorum. -> cemal.randevu +4
 > Derse koşuyorum. -> cemal.derse
 
+# Cumhuriyet Caddesi'ndeki veteriner kliniği: sağdaki odada at yarışı izleyen adam ve veteriner (three/src/mantik/klinik.js)
+[riza]
+Şşş, dur yeğenim, son düzlüğe girdiler! Hadi Merzifonlu, hadi oğlum!
+Kedi içeride aşı oluyor, ben de iki koşu bakayım dedim.
+Bak bak, dıştan atağa kalktı! Ah be, yine burun farkı...
+[riza.zil]
+Zil mi çaldı? Koş yeğenim, okul kaçmaz ama koşu kaçar. Yok, tersiydi!
+[veteriner]
+Hoş geldin! Bu tüylü beyefendinin aşısı var, birazdan bitiyor.
+Rıza Amca'yı arıyorsan sağdaki odada. Kedisini bırakıp televizyonun başına geçti yine.
+
 [haci]
 Kanka karne basalım mı? Notları değiştirelim mi?
 Renkli yazıcı bizde. Beden beş, matematik beş... Kim anlayacak?
@@ -653,6 +664,8 @@ Kültür Cafe. Tam çay içmelik yer.
 Çay, kahve, tost, limonata... Okul çıkışı gelirim.
 [dis.cami]
 Sofular Camii. Avlusu ne kadar sakin.
+[dis.veteriner]
+Veteriner kliniği. İçeriden at yarışı sesi geliyor.
 [dis.stadyum]
 Merzifon Şehir Stadyumu! Merzifonspor burada oynuyor.
 Tribün mavi beyaz. Bir maç günü gelmek lazım.

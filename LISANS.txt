@@ -1,6 +1,7 @@
 Merzifon oyununda kullanılan hazır parçalar
 
 Konuşmalar (dersler, öğretmen uyarıları, Özgür, öğrenci itirazı): Supertonic 3 ile üretilen yapay sesler (Copyright (c) 2026 Supertone Inc., model OpenRAIL-M)
+Araba: "Opel Astra G", SomeKevin (sketchfab.com/3d-models/opel-astra-g-f3eed38d0b2143889cbc465769e146cc), Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0). Değiştirildi: üçgenleri azaltıldı, dokuları köşe rengine çevrildi, camları ve ışıkları ayrıldı, plakası değiştirildi
 Kaplamalar: ambientCG (ambientcg.com), CC0
 Gökyüzü: Poly Haven, suburban_garden ve kloofendal puresky, CC0
 Ağaçlar, yaprak ve gövde dokuları: ez-tree (MIT, Copyright (c) Daniel Greenheck)

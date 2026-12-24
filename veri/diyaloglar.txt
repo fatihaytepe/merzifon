@@ -708,3 +708,99 @@ Düştüm ama kimse görmediyse sayılmaz.
 [arac.kapi]
 Hop hop! Araçla okula girilmez, dışarı park et.
 Burası otopark değil evladım, dışarıda bırak.
+
+# Gazi Ortaokulu'nun köşesindeki büfe. Büfeci herkese ters konuşur.
+# Sözleri seslidir: bir satırı değiştirirsen araclar/konusma.py ile sesini de yeniden üret.
+[bufeci.1]
+Ne var? Dikilip durma karşımda.
+Alacaksan al, almayacaksan oyalama beni.
+> Bir şey alacaktım. -> bufeci.buyur
+> Kolay gelsin abi. -> bufeci.kolay +2
+> İndirim yapar mısın? -> bufeci.indirim -4
+> Sadece bakıyorum. -> bufeci.bak -2
+[bufeci.2]
+Yine mi sen? Günüm zaten kötü geçiyordu.
+Söyle bakalım, bu sefer ne?
+> Bir şey alacaktım. -> bufeci.buyur
+> Kolay gelsin abi. -> bufeci.kolay +2
+> İndirim yapar mısın? -> bufeci.indirim -4
+> Sadece bakıyorum. -> bufeci.bak -2
+[bufeci.3]
+Selam verme, selamla dükkân dönmüyor.
+Ne istiyorsun?
+> Bir şey alacaktım. -> bufeci.buyur
+> Kolay gelsin abi. -> bufeci.kolay +2
+> İndirim yapar mısın? -> bufeci.indirim -4
+> Sadece bakıyorum. -> bufeci.bak -2
+[bufeci.zil]
+Zilin çalmış, sen hâlâ büfedesin. Bana mı güveniyorsun?
+> Çabucak bir şey alacağım. -> bufeci.buyur
+> Tamam, gidiyorum. -> bufeci.git
+[bufeci.buyur]
+Alacakmış! İyi, söyle. Ağır ağır söyleme, işim var.
+[bufeci.kolay]
+Kolay gelse burada durur muyum ben? Ne istiyorsun, onu söyle.
+[bufeci.indirim]
+İndirim mi? Kapı orada. Dışarısı bedava.
+[bufeci.bak]
+Müze mi burası? Baktın, bitti. Hadi.
+[bufeci.git]
+Git tabii. Kapıyı da çarpma.
+[bufeci.kus]
+Sana satış yok. Bana eşya atan adama su bile satmam.
+> Özür dilerim abi. -> bufeci.ozur +8
+> Satmazsan satma. -> bufeci.kal -4
+[bufeci.ozur]
+Özrünü rafa koy, tozlansın. Neyse, söyle ne istiyorsun.
+[bufeci.kal]
+Satmıyorum zaten! Çık dışarı.
+[bufeci.gir]
+Ayağını sil! Yerleri daha yeni sildim.
+Kapının ağzında durma, içeri sinek doluyor.
+Hoş geldin demem, boşuna bekleme.
+[bufeci.kusgir]
+Yine mi geldin? Önce özür dile.
+[bufeci.oyalan]
+Ne dolanıyorsun? Raf mı sayıyorsun?
+Dokunma oraya! Dokunduğunu alırsın.
+Kütüphane mi burası? Alacaksan al.
+[bufeci.cik]
+Eli boş girdin, eli boş çıktın. Aferin.
+Bir daha gelme demiyorum. Ama gelme.
+[bufeci.gule]
+Güle güle demem. Yürü hadi.
+Paranı aldım, işim bitti seninle.
+[bufeci.para]
+Paran yetmiyor. Hesap bilmiyorsan okulda işin ne?
+[bufeci.cok]
+Hepsini bir seferde söylesene! Kaç ayağım var benim?
+[bufeci.hazir]
+Al, tezgâhta. Ağzına da vereyim istersen.
+Al hadi. Teşekkür etme, işime yaramıyor.
+[bufeci.gofret]
+Gofretmiş. Dişin çürüyünce bana gelme.
+[bufeci.cips]
+Cips mi? Yarısı hava onun. Şikâyet istemem.
+[bufeci.gazoz]
+Kapağını açarım ama pipet yok. Otel değil burası.
+[bufeci.ekmek]
+Köy ekmeği mi? Sofrayı da kurayım mı?
+[bufeci.fotokopi]
+Kimin defterini çekiyorsun, kopyacı seni!
+[bufeci.bilet]
+Al bileti, bin otobüse. Ne kadar uzağa gidersen o kadar iyi.
+[bufeci.kontor]
+Cep lira bitti. Zaten seni kim arayacak?
+[bufeci.vur]
+Bana mı attın onu? Sana satış yok artık!
+
+[gofret.bitti]
+Fındığını aradım, bulamadım.
+[cips.bitti]
+Gerçekten yarısı havaymış.
+[gazoz.bitti]
+Gazı burnuma kaçtı.
+[ekmek.bitti]
+Koca ekmeği kuru kuru yedim ya.
+[dis.bufe]
+Köşedeki büfe. Sahibi ters adamdır derler.

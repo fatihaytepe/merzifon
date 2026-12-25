@@ -21,6 +21,17 @@ Dükkân adları ve yerleri: Overture Maps Foundation places (CDLA-Permissive-2.
   Foursquare Open Source Places (Apache-2.0, Copyright 2024 Foursquare Labs, Inc.); sokaklar © OpenStreetMap katkıcıları (ODbL)
 Yazılım: three.js (MIT, Copyright (c) three.js authors), postprocessing (Zlib), n8ao (CC0)
 
+Park eden arabalar (Sketchfab, CC BY 4.0: creativecommons.org/licenses/by/4.0; sadeleştirildi, renkleri ve plakaları değiştirildi):
+  "DOGAN SLX", Filcomet: https://sketchfab.com/3d-models/28f27606bd864611aaaa9dab90ba0ae7
+  "Renault Logan 2004", Denis Petrushin: https://sketchfab.com/3d-models/e4f9463f6e004b90bb977d12f6375b9c
+  "Fiat Punto mk2 - Low poly model", Daniel Zhabotinsky: https://sketchfab.com/3d-models/f57b9138ff96450e8d359304b15fc3de
+  "Renault Clio 2", kulioner: https://sketchfab.com/3d-models/f9a263261f1243f78865e0588e0e6511
+  "2011 Dacia (Renault) Duster", razor24: https://sketchfab.com/3d-models/30bc2e09de66426bb67be72c95fa2476
+  "2014 Fiat Ducato", razor24: https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01
+  "Modern Hatchback - Low Poly model", Daniel Zhabotinsky: https://sketchfab.com/3d-models/055ff8a21b8d4d279debca089e2fafcd
+  "Generic sedan 2010 - Low poly model", Daniel Zhabotinsky: https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6
+  "Mercedes-Benz E-class W124 (unfinished)", OverLord: https://sketchfab.com/3d-models/4b468dbe4b6d4ca994bc7066b90781e2
+
 İnsan modelleri ve hareketler: Microsoft Rocketbox (giysi renkleri ve bir başın saçı değiştirildi)
 
 MIT License

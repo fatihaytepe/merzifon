@@ -805,6 +805,59 @@ Koca ekmeği kuru kuru yedim ya.
 [dis.bufe]
 Köşedeki büfe. Sahibi ters adamdır derler.
 
+# Kent Lokantası: Yatkın karşılar, kafa tokuşturur, ısmarlar (src/mantik/kent-ic.js). İlk iki söz Fatih'in yazdığı gibidir
+[dis.lokanta]
+Kent Lokantası. Yemeğin kokusu sokağa taşmış.
+[yatkin.hosgeldin]
+Ohowwww gardaşım hoşgeldin!
+[yatkin.yine]
+Ohowwww gardaşım, gene mi geldin, hoşgeldin!
+[yatkin.gel]
+Dur hele gardaşım, bi sarılalım yawww!
+[yatkin.ismarla]
+Gel bişey ısmarlıyım yawww!
+> Eyvallah abi, çok acıktım. -> yatkin.kabul +8
+> Sağ ol abi, tokum. -> yatkin.israr
+[yatkin.israr]
+Olmaz öyle şey yawww! Buraya gelen aç gitmez.
+> Peki abi, kırmayayım. -> yatkin.kabul +6
+> Başka sefere abi. -> yatkin.peki
+[yatkin.peki]
+Eyi gardaşım. Canın isterse seslen, buradayım.
+[yatkin.kabul]
+Heh şöyle! Aşçı, gardaşıma güzel bi tepsi hazırla!
+[yatkin.hemen]
+Geç otur şu masaya, hemen getiriyom yawww.
+[yatkin.sabir]
+Geliyo gardaşım geliyo. Sen otur, keyfine bak.
+[yatkin.getirdi]
+Buyur gardaşım, afiyet olsun!
+[yatkin.otur]
+Otur yawww, yemeğin soğuyo.
+[yatkin.sohbet]
+Ye gardaşım ye, utanma.
+Okul nasıl gidiyo? Dersleri asma ha.
+Bu yemeğin tadı başka yerde yok yawww.
+Ekmeği suyuna ban, öyle güzel olur.
+[yatkin.laf]
+Burası senin yerin gardaşım, ne zaman istersen gel.
+[yatkin.doydun]
+Afiyet olsun gardaşım! Hesap mesap yok, benden.
+[yatkin.ugurla]
+Gene gel yawww, beklerim!
+[yatkin.gitti]
+Nereye yawww? Yemeden gidilir mi hiç!
+[asci]
+Hoş geldin. Yatkın abi masada ağırlar, sen geç otur.
+[asci.koy]
+Bol koydum abi, buyur.
+[asci.hazir]
+Tepsin çıkıyor, Yatkın abi getirecek.
+[asci.doydu]
+Afiyet olsun. Tabağı silip süpürmüşsün.
+[lokanta.doydum]
+Oh be, doydum. Elinize sağlık.
+
 # Regaib: Öğretmen Parkı'nda bankta oturur, sigara ister (three/src/mantik/regaib.js)
 [regaib.gordu]
 Abi, bi' sigaran var mı?

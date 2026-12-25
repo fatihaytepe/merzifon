@@ -804,3 +804,36 @@ Gazı burnuma kaçtı.
 Koca ekmeği kuru kuru yedim ya.
 [dis.bufe]
 Köşedeki büfe. Sahibi ters adamdır derler.
+
+# Regaib: Öğretmen Parkı'nda bankta oturur, sigara ister (three/src/mantik/regaib.js)
+[regaib.gordu]
+Abi, bi' sigaran var mı?
+Şşt, abi! Sigaran var mı?
+Abi bi' bakar mısın? Sigaran var mı?
+[regaib.geldi]
+Abi, sigaran var mı?
+> Yok, ben kullanmıyorum. -> regaib.yok
+> Bırak şu mereti Regaib. -> regaib.birak +2
+> Sen ne zaman çıktın? -> regaib.cikti +2
+[regaib.1]
+Gel abi gel, çekinme. Bi' sigaran var mı?
+> Yok, ben kullanmıyorum. -> regaib.yok
+> Bırak şu mereti Regaib. -> regaib.birak +2
+> Sen ne zaman çıktın? -> regaib.cikti +2
+[regaib.2]
+Abi demin de sordum ama... Belki bulmuşsundur. Sigaran var mı?
+> Hâlâ yok. -> regaib.yok
+> Bırak şu mereti Regaib. -> regaib.birak +2
+> Ne yapıyorsun burada bütün gün? -> regaib.park +2
+[regaib.3]
+Bak bu son soruşum abi. Sigaran var mı?
+> Yok dedik ya. -> regaib.yok
+> Ne yapıyorsun burada bütün gün? -> regaib.park +2
+[regaib.yok]
+Eyvallah abi, canın sağ olsun. Ben başkasına sorarım.
+[regaib.birak]
+Bırakıcam abi, pazartesi bırakıcam. Hangi pazartesi, onu sorma.
+[regaib.cikti]
+Nerden çıktım abi? Tipime bakıp konuşma, ben berberden çıktım!
+[regaib.park]
+Nöbet tutuyorum abi. Bu bank bana emanet, ben kalkarsam park dağılır.

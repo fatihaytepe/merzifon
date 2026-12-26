@@ -1,0 +1,115 @@
+# Yan hikâyelerin konuşmaları. Biçimi diyaloglar.txt ile aynı: [kişi.başlık], altında sözler, "> Cevap -> hedef +puan".
+# Unreal'daki karşılığı araclar/metin/hikaye.txt; söz iki yerde aynı kalsın.
+
+# ---- Umut'un karnesi
+[umut.karne]
+Kanka ben o bütünlemeyi geçtim ya. Elli beş aldım, gözümle gördüm!
+Ama karnede sınıf tekrarı yazıyor. Onur da bütün bahçeye okuyor.
+> Dur, bir bakalım şu karneye. -> umut.karne.kabul +6
+> Geçmiş olsun, seneye bakarız. -> umut.karne.red -4
+[umut.karne.kabul]
+Adamsın! Önce karneyi Onur'dan al. Tosta dayanamaz o.
+[umut.karne.red]
+Sağ ol ya, çok destek oldun.
+[umut.karne.bekliyor]
+Bir şey çıktı mı kanka? Anneme daha söylemedim.
+
+[onur.karne]
+Bu karne tarihî eser kanka, bedava olmaz. Bir tosta veririm.
+[onur.karne.dost]
+Sana mı? Al kanka, sen yabancı değilsin.
+[onur.karne.verdi]
+Tost sıcak, karne senin. Zaten hepsini ezberledim.
+
+[karne.incele]
+Mühür simsiyah. Bizim okulun mührü mavi değil miydi?
+"Matamatik" yazıyor. Bunu hangi hoca yazar?
+Kenarında boydan boya kara bir çizgi var. Fotokopi bu!
+
+[bufeci.karne.once]
+Soru sormak bedava değil. Önce bir şey al.
+[bufeci.karne]
+Bu çizgi benim makinenin çizgisi. Camı çizik, üç yıldır yaptırmıyorum.
+Bir çocuk geldi. "Renkli yazıcım bozuldu abi" diye başımda ağladı.
+Yirmi tane çektirdi, on dokuzunun parasını verdi. Bulursan söyle, on kuruş borcu var.
+
+[haci.karne]
+O ne kanka? Hiç görmedim. Mührü de hiç güzel olmamış.
+> Büfeci seni anlattı Mustafa. -> haci.karne.itiraf
+> Bir de on kuruş borcun varmış. -> haci.karne.itiraf +3
+[haci.karne.itiraf]
+Tamam tamam! Denemeydi o. Bir ad lazımdı, aklıma Umut geldi.
+Onur masadan kapmış, ben de ses edemedim. Çocuk günlerdir üzülüyor ya...
+Gerçeği LH-C'de, öğretmen masasında. Teneffüste al, ama müdür koridorda.
+
+[mudur.karne]
+Bu ne evladım? Mühür siyah, matematik yanlış yazılmış. Kim yaptı bunu?
+> Mustafa yaptı hocam, denemeymiş. -> mudur.karne.soyle
+> Onu söyleyemem hocam. -> mudur.karne.sus
+[mudur.karne.soyle]
+Tahmin etmiştim. O yazıcı bugün bana gelecek. Al, bu da arkadaşının gerçek karnesi.
+[mudur.karne.sus]
+Arkadaşını satmadın, onu anladım. Ama adını yazıyorum. Al karneyi, sahibine ver.
+
+[umut.karne.son]
+Geçmişim! Elli beş! Kanka yazıyor burada, geçmişim!
+Onur! Gel de bunu oku şimdi, bağıra bağıra!
+[onur.karne.son]
+Millet! Umut geçmiş! Bu sınıfı geçmiş!
+Poğaçalar benden kanka. Bu sefer Umut'a da.
+
+# Umut'un karnesi: karne Onur'dan alındıktan sonra gündelik sözler (".yeni": karne oyuncudayken, ".gecti": hikâye bitince)
+[onur.yeni]
+Karneyi sana verdim ya, bahçe sessiz kaldı kanka.
+Neyse, sana poğaça ısmarlayayım mı? Beraber de gideriz.
+> Olur, beraber gidelim! -> onur.beraber +5
+> Olur, sen al getir. -> onur.kabul +5
+> Birlikte Cankan dinleyelim mi? -> onur.cankan +5
+> Sağ ol, aç değilim. -> onur.red
+[onur.gecti]
+Umut geçti, ben de karne okumayı bıraktım kanka. Emekli oldum.
+Sana poğaça ısmarlayayım mı? Beraber de gideriz.
+> Olur, beraber gidelim! -> onur.beraber +5
+> Olur, sen al getir. -> onur.kabul +5
+> Birlikte Cankan dinleyelim mi? -> onur.cankan +5
+> Sağ ol, aç değilim. -> onur.red
+[umut.yeni]
+Karne sende, değil mi? Aman kaybetme, rüzgâra kaptırma.
+> Birlikte Cankan dinleyelim mi? -> umut.cankan +5
+> Bende, rahat ol. -> umut.sonra
+[umut.gecti]
+Kanka ben hâlâ inanamıyorum. Elli beş! Çerçeveletecek annem.
+> Birlikte Cankan dinleyelim mi? -> umut.cankan +5
+> Hak ettin, kolay gelsin. -> umut.sonra
+[umut.sonra.yeni]
+Sağ ol kanka. Haber bekliyorum.
+[umut.sonra.gecti]
+Sağ ol. Sen olmasan hâlâ bahçede karne kovalıyordum.
+[umut.zil.yeni]
+Zil çaldı! Karneyi sonra konuşuruz.
+[umut.zil.gecti]
+Zil çaldı kanka. Geçen adam derse de girer!
+[umut.yalniz.yeni]
+Onur kantine gitti. Karneden ses var mı?
+> Birlikte Cankan dinleyelim mi? -> umut.cankan +5
+> Uğraşıyorum, görüşürüz. -> umut.yalniz.sonra
+[umut.yalniz.gecti]
+Onur kantine gitti, bu sefer bana da alacakmış. Günleri mi karıştırdı?
+> Birlikte Cankan dinleyelim mi? -> umut.cankan +5
+> Tadını çıkar, görüşürüz. -> umut.yalniz.sonra
+[umut.cankan.gecti]
+Tamam, dinleyelim! Bugün her şarkı güzel. Gel oturalım, telefonumdan açayım.
+
+# Karneyi yakından inceleme ekranı: doğru yerler sırasıyla karne.incele'nin üç satırını söyler
+[karne.incele.ad]
+Adı Umut, sınıfı da doğru. Burada bir şey yok.
+[karne.incele.not]
+Notların hepsi elle yazılmış gibi. Asıl tuhaflık başka yerde.
+[karne.incele.imza]
+İmza müdürünkine benziyor. Bunu da mı çalışmış?
+[karne.incele.bitti]
+Bu karne sahte! Fotokopiyi kim çeker? Gazi Büfe'deki adam bilir.
+[karne.gercek]
+İşte gerçek karne. Mührü mavi, Umut geçmiş! Şimdi müdüre görünmeden çıkayım.
+[karne.kurtuldum]
+Oh be, kimse görmedi. Umut nerede?

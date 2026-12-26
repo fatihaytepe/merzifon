@@ -1,7 +1,127 @@
-# Yan hikâyelerin konuşmaları. Biçimi diyaloglar.txt ile aynı: [kişi.başlık], altında sözler, "> Cevap -> hedef +puan".
+# Hikâyelerin konuşmaları. Biçimi diyaloglar.txt ile aynı: [kişi.başlık], altında sözler, "> Cevap -> hedef +puan".
 # Unreal'daki karşılığı araclar/metin/hikaye.txt; söz iki yerde aynı kalsın.
 
-# ---- Umut'un karnesi
+# Pazartesi
+[mudur.sonzil]
+Sevgili öğrenciler. Size bir haberim var, kısa söyleyeceğim.
+Bu bina 1960'tan beri ayakta. Haziran'da boşaltılacak, sonra yıkılacak.
+Karar böyle. Şimdi sessizce sınıflara.
+[zeynep.sonzil]
+Duydun mu? Yıkacaklarmış! Şu levhaya bak, 1960 yazıyor.
+Tarihi yapı sayılırsa yıkamazlar. Ama kanıt lazım, bir de imza.
+> Ben varım, nereden başlıyoruz? -> zeynep.sonzil.kabul +10
+> Bizi kim dinler ki? -> zeynep.sonzil.kimse
+[zeynep.sonzil.kimse]
+Tek başımıza kimse. Ama bu okuldan bütün Merzifon geçti. Hadi, gel.
+[zeynep.sonzil.kabul]
+Eski bir fotoğraf, binanın planı, bir sürü de imza. Önce Elif'e git, dosya işini o bilir.
+[elif.sonzil]
+Dosya mı? Bende üç tane boş var. Renklerine göre dizili.
+Al, kırmızısını. Köşelerini kıvırma ama!
+
+# Salı
+[yatkin.sonzil]
+Eski fotoğraf mı? Vardı gardaşım, açılış günü çekilmiş. Bütün Merzifon kapıda!
+Taşhan'daki fotoğrafçı Nuri Amca'nındı o. Git selamımı söyle yawww!
+[sonzil.not.tashan]
+"Dükkân Bedesten'in yanına taşındı. Nuri."
+[sonzil.not.bedesten]
+"Öğleden sonra saat kulesinin dibindeyim. Çay getiren beklemez. Nuri."
+[nuri]
+Bu kuleyi kırk yıldır çekerim, bir kere gülmedi. Buyur evladım?
+> Okulun açılış fotoğrafını arıyorum. -> nuri.foto
+> Yatkın abinin selamı var. -> nuri.selam +5
+[nuri.selam]
+Yatkın mı? Sarılırken makinemi kırmıştı. Sen de selam söyle, ama uzaktan.
+[nuri.foto]
+Babam çekmiş onu. Bak, ön sıradaki şu küçük çocuk benim.
+Yıkacaklarmış demek... Al, sende dursun. Benim yerime de sen itiraz et.
+
+# Çarşamba
+[mudur.sonzil.kova]
+Kova mı koydun oraya? Aferin. Benim gücüm artık kovaya bile yetmiyor.
+Bu çatı dayanmaz evladım. Boşuna umutlanma.
+[sonzil.plan]
+"Merzifon Lisesi, 1960." Plan duruyor! Toz içinde ama sapasağlam.
+[mudur.sonzil.plan]
+Dur bakayım. O elindeki... Ben o planı yıllardır arıyordum.
+Adını yazıyorum, dolap karıştırılmaz. Plan sende kalsın. Ben görmedim.
+
+# Perşembe
+[yatkin.imza]
+İmza mı? Atarım da gardaşım, benim okulla işim ne yawww?
+> Öğlen burası kiminle doluyor abi? -> yatkin.imza.tam
+> Atsan yeter abi. -> yatkin.imza.az
+[yatkin.imza.tam]
+Ohowwww, doğru diyon! Millet, kalkın, herkes imza atacak!
+[yatkin.imza.az]
+Attım gardaşım. Aşçı da atsın bari.
+[bufeci.imza]
+İmza bedava mı? Bedava şeyden hayır gelmez.
+> Okul giderse kime ters konuşacaksın? -> bufeci.imza.tam
+> Kalem bile benden. -> bufeci.imza.az
+[bufeci.imza.tam]
+...Ver şu kâğıdı. Tezgâha bırak, gelene imzalatmadan mal vermem.
+[bufeci.imza.az]
+Kalemin de kötüymüş. Attım, git.
+[riza.imza]
+Şşşt, son düzlük! İmza mımza sonra!
+> Beklerim Rıza Amca. -> riza.imza.tam
+> Hemen atıver, işim var. -> riza.imza.az
+[riza.imza.tam]
+KAZANDIK! Ver yeğenim ver, hepsini imzalarım! Kedi de pati bassın!
+[riza.imza.az]
+Nereyi imzaladım ben? Bak, kaçırdık yarışı.
+[regaib.imza]
+İmza kolay abi. Sigaran var mı, onu söyle.
+> Şantiye gelirse bankın da gider Regaib. -> regaib.imza.tam
+> Yok. İmzayı at hadi. -> regaib.imza.az
+[regaib.imza.tam]
+Bankım mı? Abi ver o kâğıdı, parkın hepsine imzalatırım!
+[regaib.imza.az]
+Attım abi. Okunmuyorsa okunmasın, sanat o.
+[kantinci.imza]
+Okul taşınırsa kantin de taşınır yeğenim. Bana fark etmez.
+> Veresiye defterindekileri nasıl bulacaksın? -> kantinci.imza.tam
+> Yine de at be abi. -> kantinci.imza.az
+[kantinci.imza.tam]
+Eyvah, doğru! Defterdeki herkes imza atacak. Atmayana tost yok!
+[kantinci.imza.az]
+Attım. Tost alacak mısın?
+[onur.imza]
+Yirmi imza kanka! Umut karnesini göstere göstere topladı.
+[cemal.imza]
+Otuz imza lan! 10-B bile attı. Atmayana sahayı kapattım!
+[haci.imza]
+Dilekçeyi ben bastım kanka. Bu sefer mühür de mavi, her şey kitabına uygun.
+
+# Cuma
+[zeynep.dosya]
+Hepsi burada. Fotoğraf, plan, imzalar. Belediyeye yetiştir, ben zili oyalarım.
+[zeynep.dosya.eksik]
+Dosyada eksik var. Önce onu bulursan şansımız artar. İstersen böyle de götür.
+[memur]
+Öğle arasına beş dakika kala gelinir mi? Ver bakalım.
+[memur.90]
+Bu kadar imzayı bir tek asfalt için görmüştüm. Tamamdır, bu binaya kimse dokunamaz.
+[memur.50]
+Yıkılmaz bu bina, onu yazarım. Ama okul yine taşınır evladım, karar çıktı.
+[memur.0]
+Alıyorum evladım. Ama bu kadarla karar dönmez. Emek vermişsin, belli.
+
+[son.90]
+Otuz yıldır bu zili ben çaldırırım. Bugün sıra sende evladım.
+[son.90.zeynep]
+Hadi, bas! Bütün Merzifon duysun!
+[son.50]
+Bina kaldı. Bir gün müze olur, gelir gezeriz.
+[son.50.mert]
+Kaleye geçen yok diye bir köşe de yapsınlar.
+[son.0]
+Olmadı. Ama herkes geldi, bak.
+[son.0.mert]
+Zil çalana kadar teneffüs bizim. Top nerede?
+
 [umut.karne]
 Kanka ben o bütünlemeyi geçtim ya. Elli beş aldım, gözümle gördüm!
 Ama karnede sınıf tekrarı yazıyor. Onur da bütün bahçeye okuyor.
@@ -58,6 +178,75 @@ Onur! Gel de bunu oku şimdi, bağıra bağıra!
 Millet! Umut geçmiş! Bu sınıfı geçmiş!
 Poğaçalar benden kanka. Bu sefer Umut'a da.
 
+[cemal.dert]
+Gel yeğenim gel. Bak şu kâğıda, "Satılık" yazmışlar benim sahaya.
+Otopark yapacaklarmış lan! On yıllık çimin üstüne araba koyacaklar.
+Elli lira kira açığım var. Bidonda bir tek mazot kokusu kaldı.
+> Toplarız abi o parayı. -> cemal.dert.kabul +10
+> Zor iş abi, kolay gelsin. -> cemal.dert.red
+[cemal.dert.kabul]
+Toplar mıyız? Lan gözüme toz kaçtı, dur.
+Al bu afişleri, as. Astra'yı da al, Yatkın'ın taşıtacak yemeği var.
+Bir de 10-B'yi yenelim, millet seyretmeye gelsin!
+[cemal.dert.red]
+Haklısın yeğenim. Otur bari, saha dururken seyredelim.
+[cemal.dert.bekliyor]
+Bidonu salladım, biraz ses geliyor. Devam yeğenim!
+
+[kantinci.afis]
+Cemal'in sahası mı? Orada az top oynamadık. As şuraya, al bu da benden.
+[bufeci.afis]
+Cam benim, bant senin. Para mı? Kapı orada.
+[yatkin.afis]
+Ohowwww gardaşım, o saha kapanır mı yawww! Al şunu bidona at.
+Taşınacak üç tepsim var. Götür, onun parası da bidona.
+[veteriner.afis]
+Tabii, girişe asalım. Rıza Amca da at yarışından başını kaldırınca görür.
+[riza.afis]
+Maç mı var? Kaça veriyorlar? Yok yok, alışkanlık işte.
+[regaib.afis]
+Para yok abi ama afişin başında dururum. Kimse sökemez.
+
+[yatkin.tepsi]
+Yavaş sür gardaşım, çorba var içinde yawww!
+[tepsi.carpma]
+Eyvah, çorba! Yarısı koltuğa gitti.
+[tepsi.teslim]
+Hâlâ sıcak, eline sağlık. Parasını al, Cemal'e de selam söyle.
+[tepsi.teslim.dokuk]
+Bu çorba mıydı? Neyse, tabağın kenarında biraz kalmış.
+
+[mert.takim]
+Kaleci mi yok? Tamam, bu sefer ben geçiyorum. Ama gol yersem konuşmak yok!
+[burak.takim]
+Koşarım kanka, ama boş mideyle olmaz. Bir tost?
+[umut.takim]
+Gelirim tabii! Sen benim karnemi kurtardın, ben de sahayı kurtarırım.
+[umut.takim.ayran]
+Canım sıkkın kanka. Bir ayran olsa belki açılırım.
+
+[cemal.mac.once]
+Lan şu kalabalığa bak! Göbeğimi içeri çekeyim bari.
+[cemal.mac.kazandi]
+YENDİK! Bidonu getirin, bidonu! Millet para atıyor!
+[cemal.mac.berabere]
+Ezilmedik yeğenim. Bağış da fena değil.
+[cemal.mac.kaybetti]
+Olsun. Seyredenler "rövanş" diye bağırıyor, bu da para demek.
+
+[cemal.dert.son]
+Elli lira... Yeğenim, bu bidon hiç bu kadar ağır olmamıştı.
+> Hepsi senin Cemal abi. -> cemal.dert.hepsi +25
+> Üç lirası benim, tost parası. -> cemal.dert.pay +10
+[cemal.dert.hepsi]
+Al şu anahtarı. Astra artık senin de Astra'n. Çizersen yine yakarım!
+[cemal.dert.pay]
+Hakkın lan, al! Kaşarlı ye, bana da bir ısırık ayır.
+[regaib.bekci]
+Abi işe girdim! Saha artık bana emanet, ben kalkarsam çim dağılır.
+
+# ---- Ek: belgede olmayan, oyunun gerektirdiği sözler
+
 # Umut'un karnesi: karne Onur'dan alındıktan sonra gündelik sözler (".yeni": karne oyuncudayken, ".gecti": hikâye bitince)
 [onur.yeni]
 Karneyi sana verdim ya, bahçe sessiz kaldı kanka.
@@ -113,3 +302,11 @@ Bu karne sahte! Fotokopiyi kim çeker? Gazi Büfe'deki adam bilir.
 İşte gerçek karne. Mührü mavi, Umut geçmiş! Şimdi müdüre görünmeden çıkayım.
 [karne.kurtuldum]
 Oh be, kimse görmedi. Umut nerede?
+
+# Cemal'in takımı ve Son Zil: eşya verilince ve kova konunca
+[burak.takim.tost]
+Tost sıcakmış! Tamam kanka, sağ kanat bende. Maça kadar da bitiririm bunu.
+[umut.takim.geldi]
+Oh be, açıldım! Bir maç oynayalım da karneyi unutayım.
+[sonzil.kova]
+Tam altına geldi. Müdür duysa sevinir.

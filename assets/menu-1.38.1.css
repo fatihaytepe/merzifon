@@ -1,0 +1,42 @@
+#menu {
+  overflow-y:auto;
+  justify-content:safe center;
+  padding: max(30px,env(safe-area-inset-top)) max(5vw,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(6vw,env(safe-area-inset-left));
+  background:linear-gradient(90deg,#150f0df5, #150f0db8 35%,transparent 82%);
+  touch-action:pan-y;
+}
+#menu>* {flex:none;max-width:100%}
+#menu h1 {font-size:clamp(42px,min(8vw,10vh),100px)}
+#menu h2 {font-size:1.4em;margin:.12em 0 .7em}
+#menu #menusec {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,34em);min-width:0;gap:7px}
+#menusec button {font-size:1em;min-height:44px;padding:.46em .85em;background:#312621ef}
+#menusec button.secili {background:#a83449}
+#menusec button:hover {outline:1px solid #ffdda4}
+#menu .tuslar,#menu .dokuntus,#menu .kucuk {
+  color:#fff6e8;background:#191310df;border-radius:6px;
+  padding:.7em 1em;margin:1em 0 0;width:min(100%,680px);
+  font-size:clamp(14px,1.15vw,17px);line-height:1.32;
+}
+#menu .tuslar {grid-template-columns:1.2fr 2.2fr 1.15fr;gap:.22em 1em}
+#menu .tuslar b {color:#ffd294;font-weight:bold}
+#menu .kucuk {font-size:12px;color:#eadfd1;margin-top:.75em}
+#menu .kucuk a {color:#ffda9e}
+@media(max-width:650px) {
+  #menu {background:#140f0b99}
+  #menu #menusec {grid-template-columns:1fr}
+  #menu .tuslar {grid-template-columns:1fr 1.15fr .86fr;gap:.55em .65em;font-size:13px;overflow-wrap:anywhere}
+}
+@media(max-height:500px) {
+  body #menu {padding-block:24px 12px}
+  #menu h1 {font-size:36px}
+  #menu h2 {font-size:18px;margin-bottom:8px}
+  #menu #menusec {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #menu #menusec button {font-size:15px;padding:5px 8px}
+}
+#torenYon {
+  position:fixed;pointer-events:none;transform:translate(-50%,-100%);
+  color:#ffda83;background:#211811f2;border:1px solid #efb857;
+  padding:4px 10px;border-radius:6px;font:600 14px system-ui;white-space:nowrap;
+}
+#torenYon::after {content:"";position:absolute;top:100%;left:calc(50% - 7px);border:7px solid transparent;border-top-color:#efb857}
+#torenYon.kenar::after {display:none}

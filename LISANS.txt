@@ -28,9 +28,14 @@ Park eden arabalar (Sketchfab, CC BY 4.0: creativecommons.org/licenses/by/4.0; s
   "Renault Clio 2", kulioner: https://sketchfab.com/3d-models/f9a263261f1243f78865e0588e0e6511
   "2011 Dacia (Renault) Duster", razor24: https://sketchfab.com/3d-models/30bc2e09de66426bb67be72c95fa2476
   "2014 Fiat Ducato", razor24: https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01
-  "Modern Hatchback - Low Poly model", Daniel Zhabotinsky: https://sketchfab.com/3d-models/055ff8a21b8d4d279debca089e2fafcd
-  "Generic sedan 2010 - Low poly model", Daniel Zhabotinsky: https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6
   "Mercedes-Benz E-class W124 (unfinished)", OverLord: https://sketchfab.com/3d-models/4b468dbe4b6d4ca994bc7066b90781e2
+  "renault 12", mrcyb: https://sketchfab.com/3d-models/mCBsIrYpTaSzshyZuLfSN6mIPfW
+  "2014 Toyota Corolla E180 EU", Armored Wave: https://sketchfab.com/3d-models/36f95efb0585464cae43a25a3b3392e8
+  "Honda Civic 2022 (Free Download)", Ricy: https://sketchfab.com/3d-models/d5ca29a5d2f341b691118ffb5560b19b
+  "BMW E46 MSport", Ricy: https://sketchfab.com/3d-models/614c2f1660474178a1d4717b7492d1c7
+  "Fiat Uno 2001", B.M.A: https://sketchfab.com/3d-models/cf685e42e7b54f348f6d5c145f1175dc
+  "Volkswagen van T6", IrisProcess: https://sketchfab.com/3d-models/b36c0e9bf97b479f9193cce337f4d4c2
+  "Fiat Egea", SuperScriptDEV2: https://sketchfab.com/3d-models/8b0bf29d19a24ceeb60c5312090d5477
 
 İnsan modelleri ve hareketler: Microsoft Rocketbox (giysi renkleri ve bir başın saçı değiştirildi)
 

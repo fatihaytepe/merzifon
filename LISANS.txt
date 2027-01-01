@@ -2,7 +2,7 @@ Merzifon oyununda kullanılan hazır parçalar
 
 Konuşmalar (dersler, öğretmen uyarıları, Özgür, öğrenci itirazı): Supertonic 3 ile üretilen yapay sesler (Copyright (c) 2026 Supertone Inc., model OpenRAIL-M)
 Araba: "Opel Astra G", SomeKevin (sketchfab.com/3d-models/opel-astra-g-f3eed38d0b2143889cbc465769e146cc), Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0). Değiştirildi: üçgenleri azaltıldı, dokuları köşe rengine çevrildi, camları ve ışıkları ayrıldı, plakası değiştirildi
-Kaplamalar: ambientCG (ambientcg.com), CC0
+Kaplamalar: ambientCG (ambientcg.com), CC0; moloz taş: Poly Haven, rock_wall_04, CC0
 Gökyüzü: Poly Haven, suburban_garden ve kloofendal puresky, CC0
 Ağaçlar, yaprak ve gövde dokuları: ez-tree (MIT, Copyright (c) Daniel Greenheck)
 Okulun çevresindeki yollar ve bina yerleri: © OpenStreetMap contributors, ODbL 1.0 (openstreetmap.org/copyright)
@@ -22,18 +22,18 @@ Dükkân adları ve yerleri: Overture Maps Foundation places (CDLA-Permissive-2.
 Yazılım: three.js (MIT, Copyright (c) three.js authors), postprocessing (Zlib), n8ao (CC0)
 
 Park eden arabalar (Sketchfab, CC BY 4.0: creativecommons.org/licenses/by/4.0; sadeleştirildi, renkleri ve plakaları değiştirildi):
-  "DOGAN SLX", Filcomet: https://sketchfab.com/3d-models/28f27606bd864611aaaa9dab90ba0ae7
+  "Tofaş Doğan SLX Beyaz", slaxiNator: https://sketchfab.com/3d-models/0f69aa599ea249aaaab71fa3cc6c3d9d
   "Renault Logan 2004", Denis Petrushin: https://sketchfab.com/3d-models/e4f9463f6e004b90bb977d12f6375b9c
   "Fiat Punto mk2 - Low poly model", Daniel Zhabotinsky: https://sketchfab.com/3d-models/f57b9138ff96450e8d359304b15fc3de
   "Renault Clio 2", kulioner: https://sketchfab.com/3d-models/f9a263261f1243f78865e0588e0e6511
-  "2011 Dacia (Renault) Duster", razor24: https://sketchfab.com/3d-models/30bc2e09de66426bb67be72c95fa2476
+  "Dacia Duster Low Poly", solid3DDD: https://sketchfab.com/3d-models/ea275644cd634593b6a97eacf0ede405
   "2014 Fiat Ducato", razor24: https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01
   "Mercedes-Benz E-class W124 (unfinished)", OverLord: https://sketchfab.com/3d-models/4b468dbe4b6d4ca994bc7066b90781e2
-  "renault 12", mrcyb: https://sketchfab.com/3d-models/mCBsIrYpTaSzshyZuLfSN6mIPfW
+  "Dacia 1300 HighPoly", solid3ddd: https://sketchfab.com/3d-models/b9c72e6667024d4a97e56d90f3298741
   "2014 Toyota Corolla E180 EU", Armored Wave: https://sketchfab.com/3d-models/36f95efb0585464cae43a25a3b3392e8
   "Honda Civic 2022 (Free Download)", Ricy: https://sketchfab.com/3d-models/d5ca29a5d2f341b691118ffb5560b19b
   "BMW E46 MSport", Ricy: https://sketchfab.com/3d-models/614c2f1660474178a1d4717b7492d1c7
-  "Fiat Uno 2001", B.M.A: https://sketchfab.com/3d-models/cf685e42e7b54f348f6d5c145f1175dc
+  "Fiat Uno Turbo I.E Mk2", boitaloran: https://sketchfab.com/3d-models/56df35ff788e4c2a8ca59fcec5fe7158
   "Volkswagen van T6", IrisProcess: https://sketchfab.com/3d-models/b36c0e9bf97b479f9193cce337f4d4c2
   "Fiat Egea", SuperScriptDEV2: https://sketchfab.com/3d-models/8b0bf29d19a24ceeb60c5312090d5477
 

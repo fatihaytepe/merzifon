@@ -310,3 +310,11 @@ Tost sıcakmış! Tamam kanka, sağ kanat bende. Maça kadar da bitiririm bunu.
 Oh be, açıldım! Bir maç oynayalım da karneyi unutayım.
 [sonzil.kova]
 Tam altına geldi. Müdür duysa sevinir.
+[sonzil.levha]
+1960. Altmış model ama hâlâ dimdik duruyor. Dosyaya bu da yazılır.
+[sonzil.plan.cikti]
+Kimse görmedi. Plan artık dosyada.
+[sonzil.kalabalik]
+Bu zili ben de duyayım diye geldim.
+[cemal.satilik]
+Satılıkmış! Cemal abinin bundan haberi var mı?
